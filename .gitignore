@@ -1,0 +1,20 @@
+# Archives & macOS metadata
+FINAL-Household-Energy.zip
+__MACOSX/
+.DS_Store
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
